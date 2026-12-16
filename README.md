@@ -39,10 +39,3 @@ Vocational Computer Science student at the School of Computing (RAF) in Belgrade
 </div>
 
 ---
-
-### 📊 GitHub Statistika / GitHub Stats
-
-<div align="center">
-  <img height="165em" src="https://github-readme-stats.vercel.app/api?username=dimitrije-it&show_icons=true&theme=tokyonight&hide_border=true&bg_color=0d1117" />
-  <img height="165em" src="https://github-readme-stats.vercel.app/api/top-langs/?username=dimitrije-it&layout=compact&theme=tokyonight&hide_border=true&bg_color=0d1117" />
-</div>
