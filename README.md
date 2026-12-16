@@ -1,6 +1,5 @@
-<div align="center">
-  <img src="./banner.jpeg" alt="Dimitrije IT Banner" width="100%" />
-</div>
+<img width="3444" height="1184" alt="banner" src="https://github.com/user-attachments/assets/5470b306-120b-4687-ae81-ab3e6a726f0c" />
+
 
 ### 👋 O meni / About Me
 
