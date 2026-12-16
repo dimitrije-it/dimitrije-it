@@ -1,5 +1,5 @@
 <div align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0d1117,50:1f6feb,100:58a6ff&height=180§ion=header&text=Dimitrije%20S.&fontSize=42&fontColor=ffffff&animation=fadeIn&fontAlignY=35&desc=Software%20Developer%20%7C%20Linux%20%26%20Infrastructure%20%7C%20QA%20Automation&descAlignY=58&descSize=16" width="100%" />
+  <img src="./banner.jpg" alt="Dimitrije IT Banner" width="100%" />
 </div>
 
 ### 👋 O meni / About Me
